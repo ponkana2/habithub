@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_web_client_id" translatable="false">581809386155-ij7kfmgc7m04bppe8t82i4s5amgfuhlh.apps.googleusercontent.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">581809386155</string>
+    <string name="google_api_key" translatable="false">AIzaSyCcOGz71h00bTUwv--0eyjmfd2m_xcwSGE</string>
+    <string name="google_app_id" translatable="false">1:581809386155:android:5aee4b49f053eb61c5bdee</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCcOGz71h00bTUwv--0eyjmfd2m_xcwSGE</string>
+    <string name="google_storage_bucket" translatable="false">habithub-2dd33.firebasestorage.app</string>
+    <string name="project_id" translatable="false">habithub-2dd33</string>
+</resources>
